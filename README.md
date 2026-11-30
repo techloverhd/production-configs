@@ -43,6 +43,7 @@ Every configuration in this repository is actively tested on physical hardware:
 ### 3. Local AI & VRAM Benchmarks (`/ai-benchmarks` & `/ai`)
 | Benchmark Sheet / Stack | Coverage | Canonical Step-by-Step Guide |
 | :--- | :--- | :--- |
+| [`n8n-ollama`](ai/n8n-ollama) | Hardened n8n 2.49.9 + PostgreSQL 16 + Ollama 0.40.19 + Qdrant v1.20.2 Compose stack & backup script | [Self-Host n8n with Ollama in Docker Guide](https://techloverhd.com/2026/11/self-host-n8n-ollama-docker-compose/) |
 | [`snapdragon-8-elite-vs-apple-a18-pro`](ai-benchmarks/snapdragon-8-elite-vs-apple-a18-pro) | Qualcomm Oryon vs Apple A18 Pro GGUF tokens/sec, memory bandwidth & 8GB Jetsam crashes | [Snapdragon 8 Elite vs A18 Pro Guide](https://techloverhd.com/2026/11/snapdragon-8-elite-a18-pro-llm/) |
 | [`cline-ollama`](ai/cline-ollama) | Custom 32K context Modelfile, systemd Flash Attention overrides & .clinerules | [Cline + Ollama Local AI Coding Agent Guide](https://techloverhd.com/2026/11/cline-ollama-local-ai-agent-guide/) |
 | [`vram-math-quantization-matrix.md`](ai-benchmarks/vram-math-quantization-matrix.md) | DeepSeek-R1 & Llama 3 VRAM formulas (Q4_K_M vs Q8 vs FP16) | [Local LLM VRAM Math Guide](https://techloverhd.com/2026/10/run-deepseek-r1-llama-3-locally-vram-ollama-guide/) |
