@@ -27,6 +27,7 @@ Every configuration in this repository is actively tested on physical hardware:
 | [`beszel`](docker/beszel) | Beszel v0.21.2 Hub & Agent, NVML GPU telemetry, S.M.A.R.T. disk monitoring | [Beszel Docker Monitoring Guide](https://techloverhd.com/2026/11/self-host-beszel-docker-server-monitoring/) |
 | [`simplex-chat`](docker/simplex-chat) | SimpleX SMP relay, XFTP file server v7.1.4, ntfy UnifiedPush | [SimpleX Chat Setup Guide](https://techloverhd.com/2026/11/simplex-chat-setup-without-user-ids/) |
 | [`zero-downtime-nginx`](docker/zero-downtime-nginx) | Nginx 1.27 Alpine, atomic rsync directory swaps, graceful reloads | [Zero-Downtime Docker Nginx Guide](https://techloverhd.com/2026/11/zero-downtime-docker-nginx-deployment-guide/) |
+| [`jellyfin`](docker/jellyfin) | Jellyfin 12.4 non-root Docker Compose, Intel QSV/VA-API & NVIDIA NVENC | [Jellyfin vs Plex Docker Setup Guide](https://techloverhd.com/2026/12/jellyfin-vs-plex-docker-hardware-transcoding/) |
 
 ---
 
