@@ -1,0 +1,18 @@
+services:
+  adguardhome:
+    image: adguard/adguardhome:v1.0.1
+    container_name: adguardhome
+    restart: unless-stopped
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      # First-run setup wizard only; remove this line after initial onboarding
+      - "127.0.0.1:3000:3000/tcp"
+      # Admin web dashboard; access via SSH tunnel, reverse proxy, or VPN
+      - "127.0.0.1:8080:80/tcp"
+      # Optional: enable only after adding a TLS certificate in Settings > Encryption
+      # - "853:853/tcp"
+      # - "853:853/udp"
+    volumes:
+      - ./work:/opt/adguardhome/work
+      - ./conf:/opt/adguardhome/conf
