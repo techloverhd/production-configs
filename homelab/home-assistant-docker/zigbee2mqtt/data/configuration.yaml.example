@@ -1,0 +1,19 @@
+version: 5
+homeassistant:
+  enabled: true
+frontend:
+  enabled: true
+  port: 8080
+mqtt:
+  base_topic: zigbee2mqtt
+  server: mqtt://mosquitto:1883
+  user: z2m_broker
+  password: REPLACE_WITH_Z2M_PASSWORD
+serial:
+  port: /dev/ttyACM0
+  adapter: ember
+advanced:
+  channel: 25
+  network_key: GENERATE
+  pan_id: GENERATE
+  ext_pan_id: GENERATE

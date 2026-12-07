@@ -28,6 +28,7 @@ Every configuration in this repository is actively tested on physical hardware:
 | [`simplex-chat`](docker/simplex-chat) | SimpleX SMP relay, XFTP file server v7.1.4, ntfy UnifiedPush | [SimpleX Chat Setup Guide](https://techloverhd.com/2026/11/simplex-chat-setup-without-user-ids/) |
 | [`zero-downtime-nginx`](docker/zero-downtime-nginx) | Nginx 1.27 Alpine, atomic rsync directory swaps, graceful reloads | [Zero-Downtime Docker Nginx Guide](https://techloverhd.com/2026/11/zero-downtime-docker-nginx-deployment-guide/) |
 | [`jellyfin`](docker/jellyfin) | Jellyfin 12.4 non-root Docker Compose, Intel QSV/VA-API & NVIDIA NVENC | [Jellyfin vs Plex Docker Setup Guide](https://techloverhd.com/2026/12/jellyfin-vs-plex-docker-hardware-transcoding/) |
+| [`home-assistant-docker`](homelab/home-assistant-docker) | Home Assistant 2026.12.1, authenticated Mosquitto 2.1.4, Zigbee2MQTT 2.14.4 | [Home Assistant Docker Compose Guide](https://techloverhd.com/2026/12/home-assistant-docker-compose-zigbee2mqtt-guide/) |
 
 ---
 
