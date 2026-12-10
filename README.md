@@ -17,7 +17,7 @@ Every configuration in this repository is actively tested on physical hardware:
 ### 1. Docker Homelab Stacks (`/docker`)
 | Stack | Primary Components | Canonical Step-by-Step Guide |
 | :--- | :--- | :--- |
-| [`headscale`](docker/headscale) | Headscale v0.23+ mesh VPN server, DERP routing | [Headscale Docker Setup Guide](https://techloverhd.com/2026/10/self-host-headscale-docker-tailscale-vpn-guide/) |
+| [`headscale`](docker/headscale) | Headscale v0.29.8 mesh VPN server, embedded DERP & ML-KEM-768 PQC | [Headscale Docker Setup Guide](https://techloverhd.com/2026/10/self-host-headscale-docker-tailscale-vpn-guide/) |
 | [`immich`](docker/immich) | Immich, PostgreSQL + pgvector, Redis, Machine Learning | [Immich GPU Transcoding Guide](https://techloverhd.com/2026/10/self-host-immich-docker-gpu-transcoding-guide/) |
 | [`open-webui-ollama`](docker/open-webui-ollama) | Open WebUI, Ollama daemon, SearXNG privacy search | [Private ChatGPT Docker Guide](https://techloverhd.com/2026/10/self-host-open-webui-ollama-searxng-docker-guide/) |
 | [`vaultwarden`](docker/vaultwarden) | Vaultwarden, Cloudflare R2 automated Restic backups | [Vaultwarden Restic Backup Guide](https://techloverhd.com/2026/10/vaultwarden-docker-restic-cloudflare-r2-backup/) |
@@ -29,6 +29,7 @@ Every configuration in this repository is actively tested on physical hardware:
 | [`zero-downtime-nginx`](docker/zero-downtime-nginx) | Nginx 1.27 Alpine, atomic rsync directory swaps, graceful reloads | [Zero-Downtime Docker Nginx Guide](https://techloverhd.com/2026/11/zero-downtime-docker-nginx-deployment-guide/) |
 | [`jellyfin`](docker/jellyfin) | Jellyfin 12.4 non-root Docker Compose, Intel QSV/VA-API & NVIDIA NVENC | [Jellyfin vs Plex Docker Setup Guide](https://techloverhd.com/2026/12/jellyfin-vs-plex-docker-hardware-transcoding/) |
 | [`home-assistant-docker`](homelab/home-assistant-docker) | Home Assistant 2026.12.1, authenticated Mosquitto 2.1.4, Zigbee2MQTT 2.14.4 | [Home Assistant Docker Compose Guide](https://techloverhd.com/2026/12/home-assistant-docker-compose-zigbee2mqtt-guide/) |
+| [`tailscale-vs-wireguard-headscale`](homelab/tailscale-vs-wireguard-headscale) | Break-glass `wg0` MSS clamp (`10.66.0.0/24`), Linux UDP GRO hook & Headscale `v0.29.8` Compose | [Tailscale vs WireGuard & Headscale Guide](https://techloverhd.com/2026/12/tailscale-vs-wireguard-headscale-vpn-guide/) |
 
 ---
 

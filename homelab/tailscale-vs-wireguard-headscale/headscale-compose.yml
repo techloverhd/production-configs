@@ -1,0 +1,32 @@
+# TechLoverHD Production Config: Self-Hosted Headscale v0.29.8 (Hybrid Mesh Control Plane)
+# Guide: https://techloverhd.com/2026/12/tailscale-vs-wireguard-headscale-vpn-guide/
+#
+# Notes:
+# - Pinned to ghcr.io/juanfont/headscale:v0.29.8 (supports per-peer capability versions
+#   for Tailscale v1.106+ ML-KEM-768 hybrid post-quantum handshakes).
+# - Binds strictly to 127.0.0.1 so TLS termination runs behind Caddy / Nginx Proxy Manager.
+# - Upgrade sequentially across minor releases (do not skip major/minor DB migrations).
+
+services:
+  headscale:
+    image: ghcr.io/juanfont/headscale:v0.29.8
+    container_name: headscale
+    restart: unless-stopped
+    command: serve
+    ports:
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./config:/etc/headscale:ro
+      - ./data:/var/lib/headscale
+      - ./run:/var/run/headscale
+    environment:
+      - TZ=UTC
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "headscale", "health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
